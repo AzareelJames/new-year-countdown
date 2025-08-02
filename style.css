@@ -1,0 +1,29 @@
+body{
+    animation: changingColor 20s infinite alternate;
+}
+
+.title{
+    font-size: 525%;
+    color: white;
+    text-align: center;
+    animation: titleColorChanging 10s infinite alternate;
+}
+
+.countdown{
+    color: white;
+    font-size: 400%;
+    text-align: center;
+    position: absolute;
+    margin-top: 5%;
+    margin-left: 33%;
+}
+
+@keyframes changingColor{
+    0%{background-color: rgb(18, 8, 61);}
+    100%{background-color: #210084;}
+}
+
+@keyframes titleColorChanging{
+    0%{color: white;}
+    100%{color: #a5b8ff;}
+}
